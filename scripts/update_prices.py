@@ -17,7 +17,6 @@ TARGETS = [
     {"id": 1, "name": "에이스주유소", "url": "https://place.map.kakao.com/1445954313"},
     {"id": 2, "name": "가수원주유소", "url": "https://place.map.kakao.com/1744455883"},
     {"id": 4, "name": "방동주유소", "url": "https://place.map.kakao.com/11069446"},
-    {"id": 5, "name": "만년교셀프주유소", "url": "https://place.map.kakao.com/10345384"},
     {"id": 6, "name": "구암상사주유소", "url": "https://place.map.kakao.com/8707044"},
     {"id": 10, "name": "상서현대주유소", "url": "https://place.map.kakao.com/7928629"},
     {"id": 11, "name": "대도주유소", "url": "https://place.map.kakao.com/18378756"},
