@@ -1,89 +1,89 @@
 {
-  "updatedAt": "2026.12.24 11:20",
+  "updatedAt": "2026.12.24 23:39",
   "prices": {
     "2": {
       "name": "가수원주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "4": {
       "name": "방동주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "6": {
       "name": "구암상사주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "10": {
       "name": "상서현대주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "11": {
       "name": "대도주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "12": {
       "name": "동아주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "13": {
       "name": "당산주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "14": {
       "name": "대전중앙주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "15": {
       "name": "필승주유소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "7": {
       "name": "회덕IC충전소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "8": {
       "name": "유한가스충전소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     },
     "9": {
       "name": "황제충전소",
       "gasoline": null,
       "diesel": null,
       "lpg": null,
-      "updatedAt": "2026.12.24 11:20"
+      "updatedAt": "2026.12.24 23:39"
     }
   }
 }
